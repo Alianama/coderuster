@@ -323,7 +323,8 @@ mod tests {
     #[test]
     fn ps_finds_this_process() {
         let root = list_processes(std::process::id(), 1000.).unwrap();
-        assert!(root.cmd.contains("almac-code"), "{}", root.cmd);
+        // the test binary of the `almac-code` crate is almac_code-<hash>
+        assert!(root.cmd.contains("almac_code"), "{}", root.cmd);
         #[cfg(windows)]
         assert!(root.mem > 0., "the working set");
     }
