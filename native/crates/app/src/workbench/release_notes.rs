@@ -225,14 +225,14 @@ mod tests {
 
     #[test]
     fn a_github_releases_url_reads_the_releases_api() {
-        assert_eq!(release_api_url("https://github.com/Alianama/almac-code/releases", "1.148.0"), "https://api.github.com/repos/Alianama/almac-code/releases/tags/v1.148.0");
+        assert_eq!(release_api_url("https://github.com/Alianama/coderuster/releases", "1.148.0"), "https://api.github.com/repos/Alianama/coderuster/releases/tags/v1.148.0");
         assert_eq!(release_api_url("http://127.0.0.1:8080/o/r/releases/", "1.148.0-insider"), "http://127.0.0.1:8080/o/r/releases/tags/v1.148.0-insider");
     }
 
     #[test]
     fn the_page_has_upstreams_styles_the_notes_and_the_checkbox() {
-        let page = release_notes_page("# Almac Code 1.148.0\n\n## Fixes\n\n![shot](images/a.png)", "https://github.com/Alianama/almac-code/releases/", true, |code, _| code.to_owned(), "");
-        assert!(page.contains("<base href=\"https://github.com/Alianama/almac-code/releases/\" >"));
+        let page = release_notes_page("# Almac Code 1.148.0\n\n## Fixes\n\n![shot](images/a.png)", "https://github.com/Alianama/coderuster/releases/", true, |code, _| code.to_owned(), "");
+        assert!(page.contains("<base href=\"https://github.com/Alianama/coderuster/releases/\" >"));
         assert!(page.contains("max-width: 980px;") && page.contains("padding: 10px 20px;"), "renderBody's and DEFAULT_MARKDOWN_STYLES' rules");
         assert!(!page.contains("${"), "no template placeholder left");
         assert!(page.contains(">Almac Code 1.148.0</h1>"));

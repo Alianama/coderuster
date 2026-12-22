@@ -138,7 +138,7 @@ A release is made by hand; `port/notes.md` has the steps ("Update feed", "Publis
 
 ### Release notes
 
-Use [1.151.0.3](https://github.com/Alianama/almac-code/releases/tag/v1.151.0.3) as the example. Copy [the release template](../.github/RELEASE_TEMPLATE.md) to a local draft.
+Use [1.151.0.3](https://github.com/Alianama/coderuster/releases/tag/v1.151.0.3) as the example. Copy [the release template](../.github/RELEASE_TEMPLATE.md) to a local draft.
 
 1. Choose the previous published release for the channel. Skip unpublished candidates. For example, 1.151.0.3 follows 1.151.0.1 even though the 1.151.0.2 tag exists.
 2. Lead with the biggest change for someone upgrading. Put changes to signing, security or required upgrade steps above the highlights. Confirm signing and notarization against the actual builds. For Windows distinguish the installer and the executable inside the ZIP, explain how to verify them and link to the verification guide.

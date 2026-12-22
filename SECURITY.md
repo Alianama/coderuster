@@ -2,7 +2,7 @@
 
 ## Verify a Windows download
 
-Get the installer or ZIP from [GitHub Releases](https://github.com/Alianama/almac-code/releases). Before running or extracting it, find the SHA-256 digest for that exact filename in the release assets. In PowerShell, replace the example filename with yours and compare all 64 characters. Delete the file if they differ. A signature on `almac-code.exe` cannot cover extra files added to a ZIP.
+Get the installer or ZIP from [GitHub Releases](https://github.com/Alianama/coderuster/releases). Before running or extracting it, find the SHA-256 digest for that exact filename in the release assets. In PowerShell, replace the example filename with yours and compare all 64 characters. Delete the file if they differ. A signature on `almac-code.exe` cannot cover extra files added to a ZIP.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\AlmacCodeUserSetup-x64-1.150.0.1.exe
@@ -12,11 +12,11 @@ For releases announced as signed, also check the installer and the extracted `al
 
 ## Supported versions
 
-Only the latest release and the current pre-release get security fixes. Update before you report: the app updates itself on macOS, and the newest builds are on the [releases page](https://github.com/Alianama/almac-code/releases).
+Only the latest release and the current pre-release get security fixes. Update before you report: the app updates itself on macOS, and the newest builds are on the [releases page](https://github.com/Alianama/coderuster/releases).
 
 ## Report a vulnerability
 
-Report it privately through GitHub: [Report a vulnerability](https://github.com/Alianama/almac-code/security/advisories/new). Do not open a public issue, pull request or discussion about it.
+Report it privately through GitHub: [Report a vulnerability](https://github.com/Alianama/coderuster/security/advisories/new). Do not open a public issue, pull request or discussion about it.
 
 Include:
 

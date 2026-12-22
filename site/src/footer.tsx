@@ -1,4 +1,4 @@
-const repo = "https://github.com/Alianama/almac-code";
+const repo = "https://github.com/Alianama/coderuster";
 const links = [
   ["Benchmark", `${repo}#benchmark`],
   ["Coverage", `${repo}#coverage`],

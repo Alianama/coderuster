@@ -2,7 +2,7 @@
 
 **{{Most important change for users upgrading, especially a change to signing or security.}}** {{Explain what changed from the previous release, which downloads it affects and any action users must take.}}
 
-{{State the verified Windows signing and macOS notarization status. Explain how to check the installer and the extracted executable and how to verify the ZIP checksum.}} [Verify a Windows download](https://github.com/Alianama/almac-code/blob/v{{version}}/SECURITY.md#verify-a-windows-download)
+{{State the verified Windows signing and macOS notarization status. Explain how to check the installer and the extracted executable and how to verify the ZIP checksum.}} [Verify a Windows download](https://github.com/Alianama/coderuster/blob/v{{version}}/SECURITY.md#verify-a-windows-download)
 
 ## Highlights
 

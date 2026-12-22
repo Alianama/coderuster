@@ -80,7 +80,7 @@ try {
 		`pkgbase = ${name}`,
 		`pkgver = ${version}`,
 		'pkgdesc = Visual Studio Code, rebuilt in Rust',
-		'url = https://github.com/Alianama/almac-code',
+		'url = https://github.com/Alianama/coderuster',
 		`builddate = ${buildDate}`,
 		'packager = Almac Code <rokartur@users.noreply.github.com>',
 		`size = ${installedSize}`,

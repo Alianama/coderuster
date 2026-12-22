@@ -28,8 +28,8 @@ for (const [version, channel] of [['1.151.0.2', 'latest'], ['1.151.0.3-insider',
 				'X-AppImage-Name=Almac Code',
 				`X-AppImage-Version=${version}`,
 				`X-AppImage-Arch=${process.arch === 'arm64' ? 'aarch64' : 'x86_64'}`,
-				'X-AppImage-Homepage=https://github.com/Alianama/almac-code',
-				'X-AppImage-UpdateURL=https://github.com/Alianama/almac-code',
+				'X-AppImage-Homepage=https://github.com/Alianama/coderuster',
+				'X-AppImage-UpdateURL=https://github.com/Alianama/coderuster',
 			]));
 			expect(readFileSync(join(folder, desktop), 'utf8')).toBe(original);
 			const headers = readFileSync(`${image}.zsync`, 'latin1').split('\n\n')[0].split('\n');

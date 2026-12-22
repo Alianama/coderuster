@@ -72,7 +72,7 @@ jobs:
 
   publish:
     needs: build
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'Alianama/almac-code'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'Alianama/coderuster'
     permissions:
       contents: write
     environment: extension-registry

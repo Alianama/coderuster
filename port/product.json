@@ -7,9 +7,9 @@
 	"linuxDesktopName": "com.alianama.almac-code",
 	"linuxIconName": "almac-code",
 	"urlProtocol": "almac-code",
-	"updateUrl": "https://github.com/Alianama/almac-code/releases",
-	"downloadUrl": "https://github.com/Alianama/almac-code/releases/latest",
-	"releaseNotesUrl": "https://github.com/Alianama/almac-code/releases",
+	"updateUrl": "https://github.com/Alianama/coderuster/releases",
+	"downloadUrl": "https://github.com/Alianama/coderuster/releases/latest",
+	"releaseNotesUrl": "https://github.com/Alianama/coderuster/releases",
 	"release": 5,
 	"extensionEnabledApiProposals": {
 		"mrleemurray.theme-2026": [

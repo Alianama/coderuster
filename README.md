@@ -22,7 +22,7 @@
 
 VS Code 1.151.0 rebuilt as a native app in Rust on [GPUI](https://www.gpui.rs). The workbench, editor and services are Rust; extensions run unchanged in VS Code's own extension host, on Bun, and come from Open VSX. Same keyboard, mouse, settings and extension API as VS Code. VS Code itself is a plain checkout of its release tag that the build reads and never edits.
 
-Almac Code is the editor of the Almac family ([Almac Browruster](https://github.com/Alianama/almac-browruster)) and the successor of [Almac Coderuster](https://github.com/Alianama/almac-coderuster). It is built on [RSCode](https://github.com/rokartur/rscode) by Artur Rok, and installs RSCode's extensions unchanged.
+Almac Code is the editor of the Almac family ([Almac Browruster](https://github.com/Alianama/almac-browruster)) and the successor of [Almac Coderuster](https://github.com/Alianama/coderusterruster). It is built on [RSCode](https://github.com/rokartur/rscode) by Artur Rok, and installs RSCode's extensions unchanged.
 
 ## What's different
 
@@ -130,7 +130,7 @@ The [offline inventory](port/tools/translation/readme-translation.ts) compares t
 
 ## Download
 
-macOS builds are on [GitHub Releases](https://github.com/Alianama/almac-code/releases). They are not signed by Apple yet: after unzipping, allow the app once with `xattr -dr com.apple.quarantine "/Applications/Almac Code.app"`, or right-click › Open.
+macOS builds are on [GitHub Releases](https://github.com/Alianama/coderuster/releases). They are not signed by Apple yet: after unzipping, allow the app once with `xattr -dr com.apple.quarantine "/Applications/Almac Code.app"`, or right-click › Open.
 
 ## Build
 

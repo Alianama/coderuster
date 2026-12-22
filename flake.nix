@@ -25,7 +25,7 @@
             inherit (release) version;
 
             src = pkgs.fetchurl {
-              url = "https://github.com/Alianama/almac-code/releases/download/v${release.version}/AlmacCode-${release.version}-linux-${arch}.tar.gz";
+              url = "https://github.com/Alianama/coderuster/releases/download/v${release.version}/AlmacCode-${release.version}-linux-${arch}.tar.gz";
               inherit hash;
             };
 
@@ -78,7 +78,7 @@
 
             meta = {
               description = "VS Code, rebuilt in Rust";
-              homepage = "https://github.com/Alianama/almac-code";
+              homepage = "https://github.com/Alianama/coderuster";
               license = pkgs.lib.licenses.asl20;
               mainProgram = "almac-code";
               platforms = builtins.attrNames archs;

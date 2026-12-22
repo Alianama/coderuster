@@ -14,7 +14,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
-REPO = "Alianama/almac-code"
+REPO = "Alianama/coderuster"
 WINGET_ID = "rokartur.Almac Code"
 MANAGERS = {"deb": "apt-get", "rpm": "dnf", "pacman": "pacman", "flatpak": "flatpak", "snap": "snap", "nix": "nix"}
 

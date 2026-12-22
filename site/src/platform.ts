@@ -35,12 +35,12 @@ export async function architectureOf(browser: Browser): Promise<Architecture | u
     return "x64";
 }
 
-export const repo = "https://github.com/Alianama/almac-code";
+export const repo = "https://github.com/Alianama/coderuster";
 export const latest = `${repo}/releases/latest`;
 
 export async function downloadFor(os: Platform, arch: Architecture) {
   try {
-    const response = await fetch("https://api.github.com/repos/Alianama/almac-code/releases/latest", {
+    const response = await fetch("https://api.github.com/repos/Alianama/coderuster/releases/latest", {
       signal: AbortSignal.timeout(6000),
     });
     if (!response.ok) return latest;

@@ -17,15 +17,15 @@ fn release(version: &str, product_version: &str, timestamp: i64) -> Vec<u8> {
     json!({ "version": version, "productVersion": product_version, "timestamp": timestamp, "url": "AlmacCode-darwin-arm64.zip", "sha256hash": "AB".repeat(32) }).to_string().into_bytes()
 }
 
-const FEED: &str = "https://github.com/Alianama/almac-code/releases/latest/download/darwin-arm64.json";
+const FEED: &str = "https://github.com/Alianama/coderuster/releases/latest/download/darwin-arm64.json";
 
 #[test]
 fn each_channel_has_its_feed_under_the_releases_url() {
-    let releases = "https://github.com/Alianama/almac-code/releases";
+    let releases = "https://github.com/Alianama/coderuster/releases";
     assert_eq!(feed_url(releases, "darwin-arm64", "latest"), FEED);
-    assert_eq!(feed_url(&format!("{releases}/"), "darwin-arm64", "pre-release"), "https://github.com/Alianama/almac-code/releases/download/pre-release/darwin-arm64-prerelease.json");
-    assert_eq!(feed_url(releases, "darwin-x64", "latest"), "https://github.com/Alianama/almac-code/releases/latest/download/darwin-x64.json");
-    assert_eq!(feed_url(releases, "darwin-x64", "pre-release"), "https://github.com/Alianama/almac-code/releases/download/pre-release/darwin-x64-prerelease.json");
+    assert_eq!(feed_url(&format!("{releases}/"), "darwin-arm64", "pre-release"), "https://github.com/Alianama/coderuster/releases/download/pre-release/darwin-arm64-prerelease.json");
+    assert_eq!(feed_url(releases, "darwin-x64", "latest"), "https://github.com/Alianama/coderuster/releases/latest/download/darwin-x64.json");
+    assert_eq!(feed_url(releases, "darwin-x64", "pre-release"), "https://github.com/Alianama/coderuster/releases/download/pre-release/darwin-x64-prerelease.json");
 }
 
 #[test]
@@ -84,7 +84,7 @@ fn a_release_that_is_not_a_non_negative_integer_is_refused() {
 #[test]
 fn a_later_build_is_an_update_with_its_zip_beside_the_feed() {
     let update = parse_feed(FEED, 200, &entry("bbbb", 2_000), &build()).unwrap().unwrap();
-    assert_eq!(update.url, "https://github.com/Alianama/almac-code/releases/latest/download/AlmacCode-darwin-arm64.zip");
+    assert_eq!(update.url, "https://github.com/Alianama/coderuster/releases/latest/download/AlmacCode-darwin-arm64.zip");
     assert_eq!(update.sha256hash, "ab".repeat(32));
     assert_eq!((update.version.as_str(), update.product_version.as_str(), update.timestamp), ("bbbb", "1.148.0", 2_000));
 }
@@ -326,7 +326,7 @@ fn an_update_found_on_linux_waits_and_download_opens_the_download_page(cx: &mut 
     assert_eq!(service.read_with(cx, |service, _| service.state().type_name()), "available for download");
     service.update(cx, |service, cx| service.download_update(true, cx));
     // port/product.json `downloadUrl`: the feed's archive would not upgrade a .deb, .rpm or AppImage install.
-    assert_eq!(cx.opened_url().as_deref(), Some("https://github.com/Alianama/almac-code/releases/latest"));
+    assert_eq!(cx.opened_url().as_deref(), Some("https://github.com/Alianama/coderuster/releases/latest"));
     assert_eq!(service.read_with(cx, |service, _| service.state().type_name()), "idle");
 }
 

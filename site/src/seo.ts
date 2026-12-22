@@ -116,7 +116,7 @@ export function pageHead(
               screenshot: screenshots.map((path) => origin + path),
               applicationCategory: "DeveloperApplication",
               operatingSystem: ["macOS", "Linux", "Windows"],
-              downloadUrl: "https://github.com/Alianama/almac-code/releases/latest",
+              downloadUrl: "https://github.com/Alianama/coderuster/releases/latest",
               offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
             },
           }),

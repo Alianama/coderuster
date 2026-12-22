@@ -9,7 +9,7 @@ function benchmarkRows(notes: string) {
 	return table.split('\n').filter(line => line.startsWith('|')).map(line => line.split('|').slice(1, -1).map(cell => cell.trim()));
 }
 
-const repo = 'https://github.com/Alianama/almac-code';
+const repo = 'https://github.com/Alianama/coderuster';
 const tagPattern = /^v(\d+\.\d+\.\d+)\.\d+(-insider)?$/;
 const editors = ['Almac Code', 'VS Code', 'Zed', 'Winc', 'Wu'];
 const colors = ['#f3632f', '#418bd6', '#879299', '#a065c4', '#348869'];
@@ -73,7 +73,7 @@ export function render(draft: string, tag: string, previous: string) {
 	if (!match || !tagPattern.test(previous) || previous === tag) throw new Error('Expected distinct Almac Code version tags');
 	const version = tag.slice(1);
 	const release = `${repo}/releases/tag/${tag}`;
-	const image = `https://raw.githubusercontent.com/Alianama/almac-code/main/port/results/releases/${tag}.svg`;
+	const image = `https://raw.githubusercontent.com/Alianama/coderuster/main/port/results/releases/${tag}.svg`;
 	const fields = new Map(Object.entries({
 		channel: match[2] ? 'Insiders' : 'Stable', version, upstream: match[1], previous: previous.slice(1), release,
 		assets: `${repo}/releases/download/${tag}`, compare: `${repo}/compare/${previous}...${tag}`,

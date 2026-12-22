@@ -147,7 +147,7 @@ function Benchmark() {
       </div>
       <p className="flex justify-between border-t-[0.5px] border-panel-line px-[15px] py-2 text-panel-muted">
         <a
-          href="https://github.com/Alianama/almac-code/releases/tag/v1.151.0.5"
+          href="https://github.com/Alianama/coderuster/releases/tag/v1.151.0.5"
           className="transition-colors duration-150 hover:text-panel-fg"
         >
           How it was measured

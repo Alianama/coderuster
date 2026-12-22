@@ -21,7 +21,7 @@ writeFileSync(`${publicDir}/sitemap.xml`, sitemap());
 mkdirSync(`${publicDir}/.well-known`, { recursive: true });
 writeFileSync(
   `${publicDir}/.well-known/funding-manifest-urls`,
-  "https://almac-code.app/funding.json\nhttps://github.com/Alianama/almac-code/blob/main/funding.json\n",
+  "https://almac-code.app/funding.json\nhttps://github.com/Alianama/coderuster/blob/main/funding.json\n",
 );
 export default defineConfig({
   publicDir,
