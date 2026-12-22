@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
       unsigned:
-        description: Publish an ad-hoc signed release without Apple signing credentials (users allow it once in Gatekeeper)
+        description: Publish an ad-hoc signed release without Apple signing credentials (people allow it once in Gatekeeper)
         type: boolean
         default: false
 
