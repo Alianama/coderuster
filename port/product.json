@@ -10,7 +10,7 @@
 	"updateUrl": "https://github.com/Alianama/coderuster/releases",
 	"downloadUrl": "https://github.com/Alianama/coderuster/releases/latest",
 	"releaseNotesUrl": "https://github.com/Alianama/coderuster/releases",
-	"release": 5,
+	"release": 6,
 	"extensionEnabledApiProposals": {
 		"mrleemurray.theme-2026": [
 			"css"
